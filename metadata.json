@@ -1,0 +1,6 @@
+{
+  "name": "Smart Chart AI Agent",
+  "description": "Floating AI chart analysis assistant for educational technical analysis using Android MediaProjection and multimodal Gemini vision.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
